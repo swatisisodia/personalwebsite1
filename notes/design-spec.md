@@ -1,0 +1,2 @@
+# Design reference
+Warm ivory #f3ede4, off-white cards #faf7f2, emerald #0b7e59, dark teal #06494a, muted gray #596963, borders #e5dacc. System sans-serif with light oversized headings; 8px spacing scale; 1120px content width; 80px section gaps; 24px card corners; subtle shadows; solid green and outlined buttons. Two-column hero and restrained editorial listing sections. Stack on mobile. No external fonts or images.

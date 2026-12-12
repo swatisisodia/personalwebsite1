@@ -1,0 +1,9 @@
+http://localhost:8080/index.html HTTP 200
+http://localhost:8080/projects/aws-s3-data-protection-kms-encryption-enforcement.html HTTP 200
+http://localhost:8080/projects/enterprise-security-data-protection-platform.html HTTP 200
+http://localhost:8080/projects/secure-file-vault-privacy-protection.html HTTP 200
+http://localhost:8080/projects/compliance-as-a-code-security-compliance-grc-tracking-platform.html HTTP 200
+http://localhost:8080/projects/digital-privacy-enterprise-data-protection-framework.html HTTP 200
+All local links, CSS, JavaScript and fragment targets verified.
+All five project titles and twelve description bullets match normalized CV text.
+CV HTTP 200; byte-identical SHA256 74d976a34336c1a9219d602baf931c63a7855375c5d860575684440b4d0c228e

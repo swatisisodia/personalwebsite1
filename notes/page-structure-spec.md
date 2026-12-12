@@ -1,0 +1,3 @@
+# Structure reference
+Category screenshot: centered content, category navigation, wide banner, prominent title, article listing. Local post HTML: ['Blockchain Basics', 'What is centralized and distributed ledger?', 'Why decentralized ledger is taken in count instead of centralized?', 'Types of blockchain', 'Features of Blockchain\n', 'Applications of blockchain in cybersecurity or in normal', 'Related Posts', 'Comments']
+Adaptation: projects section with category filters and cards; five standalone detail pages with title, CV category metadata, original description bullets and related projects. No borrowed article content, dates, imagery, or author data.

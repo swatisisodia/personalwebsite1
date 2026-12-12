@@ -1,0 +1,66 @@
+Swati Sisodia
+Gandhinagar, Gujarat, India | swatisisodia127@gmail.com | linkedin.com/in/swatisisodia | github.com/swatisisodia
+SUMMARY
+Result driven master graduate with interest to contribute to digital privacy initiatives while continuing to build toward enterprise
+security operations. Proven track record of improving system performance and enhancing incident response times. Adept at
+ensuring ISO 27001 compliance, driving digital privacy initiatives, and maintaining SLAs through proactive troubleshooting. Strong
+communicator with a collaborative approach to team improvement, risk management, and digital trust.
+SKILLS
+Technical:
+• Cybersecurity Fundamentals: TCP/IP, DNS, HTTP/S, Protocol & Network Traffic Analysis, Windows & Linux Systems
+• Programming & Tools: Python, Bash, PowerShell, Nessus, Nmap, Wireshark, Metasploit, Splunk
+• Networking & OS: TCP/IP & Protocol Analysis, Linux System administration, Firewall Configuration, Snort IDS/IPS
+• IT Audit & GRC: IT General Controls (ITGC), Test of Design (TOD) & Operating Effectiveness (TOE), Gap Assessment
+• Audit & Risk Management: Risk Register Development, Privacy Risk Assessment, Control Testing, Compliance Documentation
+• Privacy & Data Protection: GDPR, India DPDP Act, Privacy Impact Assessments (PIA/DPIA), ROPA, CIS Benchmark
+• Digital Trust and Privacy: Data Protection and Compliance, Digital Trust, Privacy Governance, Enterprise/Customer Identity
+Non-Technical:
+• Active listener skilled in addressing customer needs, resolving queries, and inspiring teams towards achieving shared goals.
+EXPERIENCE
+Center Of Excellence, NFSU Gandhinagar 06/2026 – Present
+Cybersecurity intern
+• Conducted digital forensic investigations, incident response, and threat analysis across web and endpoint environments while
+supporting compliance, evidence handling, and MITRE ATT&CK-based security assessments.
+CTF Player, Try hack me 05/2026 - Present
+Remote
+• Actively learning and executing Capture The Flag challenges in the field of Web VAPT, SOC operations, and threat detection.
+PROJECTS
+Digital Privacy & Enterprise Data Protection Framework (Privacy Governance & Compliance)
+• Architected a comprehensive Digital Privacy framework ensuring strict compliance with GDPR and the India DPDP Act, elevating
+digital trust and online protection for enterprise data ecosystems.
+• Streamlined Privacy Impact Assessments (PIA/DPIA) and developed dynamic Records of Processing Activities (ROPA) to map
+sensitive data flows and strictly enforce privacy-by-design principles.
+• Integrated identity governance controls for enterprise and customer identity, establishing automated compliance monitoring and
+risk register tracking for data privacy violations.
+AWS S3 Data Protection & KMS Encryption Enforcement (Cloud Security)
+• Implemented S3 SSE-KMS encryption using a customer-managed KMS key with automatic rotation and IAM-controlled key
+usage.
+• Enforced encryption compliance through S3 bucket policies, denying object uploads that did not use the approved KMS key.
+• Validated encryption metadata and access-control behavior while applying NIST and PCI-DSS aligned data-protection practices.
+Secure File Vault & Privacy Protection (Data-at-Rest Security)
+• Developed a secure file vault implementing AES-256-GCM encryption for data-at-rest protection and SHA-256 hashing for in-
+tegrity verification.
+• Implemented RSA-based key protection to securely manage file encryption keys while preventing plaintext data exposure during
+storage.
+• Tested encrypted file storage, controlled decryption, integrity verification, and tamper-detection workflows.
+• Mapped security controls to NIST and ISO 27001 requirements for cryptographic protection, access control, and information
+security.
+Compliance as a code — Security Compliance & GRC Tracking Platform (Python Flask)
+• Developed a multi-framework GRC platform supporting ISO 27001, SOC 2, NIST CSF, HIPAA, and PCI DSS, enabling compliance
+automation, control mapping, audit tracking, and enterprise governance workflows.
+Enterprise Security & Data Protection Platform (Security Architecture & Automation)
+• Architected an integrated security platform combining VAPT, IAM, SIEM, and DLP to centralize security assessments, identity
+governance, sensitive-data protection, and automated incident workflows for risk-driven remediation.
+CERTIFICATIONS
+ISO/IEC 27701 Lead Auditor (Mastermind) | ISO/IEC 27001 InfoSec Associate (SkillFront) | MITRE ATT&CK v13 (AttackIQ) |
+API Security (APIsec) | SOC Member (LetsDefend) | Adv. SQLite Queries (Belkasoft) | Intro to Cybersecurity (Cisco)
+EDUCATION
+National Forensic Sciences University (NFSU), Gandhinagar 2025 – Present
+M.Sc. Digital Forensics and Information Security (CGPA: 8.4)
+• Participated in cybersecurity workshops, CTF competitions, and guest lectures on AI and information security.
+Dr. C.V. Raman University, Kargi Road, Kota, Bilaspur 2023 – 2025
+M.Sc. Mathematics
+ACHIEVEMENTS
+• Qualification in Forensic Aptitude and Caliber Test (FACT): Ministry Of Home Affairs (MHA), GOI (Expires Jun 2028).
+• NFSU ISEA File System Forensics Hackathon: Completed intensive offline hands-on training covering investigation method-
+ologies, file system analysis, and artifact examination from 07–11 February 2026.
